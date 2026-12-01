@@ -1,11 +1,11 @@
 {
   "19.0": {
     "l10n_do_ai_invoice_lde": {
-      "fecha": "2026-10-24",
-      "titulo": "Sucursales con el mismo RNC",
+      "fecha": "2026-11-23",
+      "titulo": "facturas largas ya no llegan truncadas",
       "urgente": false,
       "url": "https://apps.odoo.com/apps/modules/19.0/l10n_do_ai_invoice_lde",
-      "version": "19.0.5.0.3"
+      "version": "19.0.5.0.4"
     },
     "l10n_do_ai_payments_lde": {
       "url": "https://apps.odoo.com/apps/modules/19.0/l10n_do_ai_payments_lde",
@@ -27,11 +27,11 @@
       "version": "19.0.1.0.2"
     },
     "l10n_do_ncf_lde": {
-      "fecha": "2026-11-18",
-      "titulo": "seriales por línea en la factura impresa",
+      "fecha": "2026-11-23",
+      "titulo": "la factura impresa no falla con lotes de componentes de un kit",
       "urgente": false,
       "url": "https://apps.odoo.com/apps/modules/19.0/l10n_do_ncf_lde",
-      "version": "19.0.5.20.0"
+      "version": "19.0.5.20.1"
     },
     "l10n_do_pos_lde": {
       "fecha": "2026-11-21",
@@ -57,17 +57,20 @@
   },
   "20.0": {
     "l10n_do_ai_invoice_lde": {
-      "fecha": "2026-10-24",
-      "titulo": "Sucursales con el mismo RNC",
+      "fecha": "2026-11-23",
+      "titulo": "facturas largas ya no llegan truncadas",
       "urgente": false,
       "url": "https://apps.odoo.com/apps/modules/20.0/l10n_do_ai_invoice_lde",
-      "version": "20.0.5.0.3"
+      "version": "20.0.5.0.4"
     },
     "l10n_do_ai_payments_lde": {
       "url": "https://apps.odoo.com/apps/modules/20.0/l10n_do_ai_payments_lde",
       "version": "20.0.2.1.2"
     },
     "l10n_do_ai_quotes_lde": {
+      "fecha": "2026-11-23",
+      "titulo": "Odoo 20 con Punto de Venta e Inventario no podía instalar/actualizar 1.2.1",
+      "urgente": false,
       "url": "https://apps.odoo.com/apps/modules/20.0/l10n_do_ai_quotes_lde",
       "version": "20.0.1.2.2"
     },
@@ -83,18 +86,18 @@
       "version": "20.0.1.0.2"
     },
     "l10n_do_ncf_lde": {
-      "fecha": "2026-11-21",
-      "titulo": "tipo de comprobante según el cliente y seriales por línea en la factura impresa",
+      "fecha": "2026-11-23",
+      "titulo": "la factura impresa no falla con lotes de componentes de un kit",
       "urgente": false,
       "url": "https://apps.odoo.com/apps/modules/20.0/l10n_do_ncf_lde",
-      "version": "20.0.5.20.0"
+      "version": "20.0.5.20.1"
     },
     "l10n_do_pos_lde": {
-      "fecha": "2026-11-21",
-      "titulo": "ticket: datos del emisor en la cabecera y sin QR de autofactura",
+      "fecha": "2026-11-23",
+      "titulo": "Odoo 20 con Punto de Venta e Inventario no podía instalar/actualizar 1.2.1",
       "urgente": false,
       "url": "https://apps.odoo.com/apps/modules/20.0/l10n_do_pos_lde",
-      "version": "20.0.1.2.1"
+      "version": "20.0.1.2.2"
     },
     "l10n_do_reports_lde": {
       "fecha": "2026-10-29",
