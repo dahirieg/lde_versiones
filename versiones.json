@@ -16,8 +16,11 @@
       "version": "19.0.1.2.2"
     },
     "l10n_do_books_auditor_lde": {
+      "fecha": "2026-12-03",
+      "titulo": "Auditor de Libros 19.0.1.2.4",
+      "urgente": false,
       "url": "https://apps.odoo.com/apps/modules/19.0/l10n_do_books_auditor_lde",
-      "version": "19.0.1.2.3"
+      "version": "19.0.1.2.4"
     },
     "l10n_do_currency_rate_lde": {
       "fecha": "2026-10-29",
