@@ -1,11 +1,11 @@
 {
   "19.0": {
     "l10n_do_ai_invoice_lde": {
-      "fecha": "2026-11-23",
-      "titulo": "facturas largas ya no llegan truncadas",
+      "fecha": "2026-12-02",
+      "titulo": "NCF e-CF 19.0.5.21.0, Factura IA 19.0.5.1.0, Reportes 19.0.3.12.0",
       "urgente": false,
       "url": "https://apps.odoo.com/apps/modules/19.0/l10n_do_ai_invoice_lde",
-      "version": "19.0.5.0.4"
+      "version": "19.0.5.1.0"
     },
     "l10n_do_ai_payments_lde": {
       "url": "https://apps.odoo.com/apps/modules/19.0/l10n_do_ai_payments_lde",
@@ -27,11 +27,11 @@
       "version": "19.0.1.0.2"
     },
     "l10n_do_ncf_lde": {
-      "fecha": "2026-11-23",
-      "titulo": "la factura impresa no falla con lotes de componentes de un kit",
+      "fecha": "2026-12-02",
+      "titulo": "NCF e-CF 19.0.5.21.0, Factura IA 19.0.5.1.0, Reportes 19.0.3.12.0",
       "urgente": false,
       "url": "https://apps.odoo.com/apps/modules/19.0/l10n_do_ncf_lde",
-      "version": "19.0.5.20.1"
+      "version": "19.0.5.21.0"
     },
     "l10n_do_pos_lde": {
       "fecha": "2026-11-21",
@@ -41,11 +41,11 @@
       "version": "19.0.1.2.1"
     },
     "l10n_do_reports_lde": {
-      "fecha": "2026-10-29",
-      "titulo": "El número interno de la factura ya no se toma como NCF",
+      "fecha": "2026-12-02",
+      "titulo": "NCF e-CF 19.0.5.21.0, Factura IA 19.0.5.1.0, Reportes 19.0.3.12.0",
       "urgente": false,
       "url": "https://apps.odoo.com/apps/modules/19.0/l10n_do_reports_lde",
-      "version": "19.0.3.11.1"
+      "version": "19.0.3.12.0"
     },
     "l10n_do_rnc_sync_lde": {
       "fecha": "2026-11-06",
