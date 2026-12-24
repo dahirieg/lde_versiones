@@ -30,11 +30,11 @@
       "version": "19.0.1.0.2"
     },
     "l10n_do_ncf_lde": {
-      "fecha": "2026-12-02",
-      "titulo": "NCF e-CF 19.0.5.21.0, Factura IA 19.0.5.1.0, Reportes 19.0.3.12.0",
+      "fecha": "2026-12-24",
+      "titulo": "NCF 19.0.5.21.1",
       "urgente": false,
       "url": "https://apps.odoo.com/apps/modules/19.0/l10n_do_ncf_lde",
-      "version": "19.0.5.21.0"
+      "version": "19.0.5.21.1"
     },
     "l10n_do_pos_lde": {
       "fecha": "2026-11-21",
